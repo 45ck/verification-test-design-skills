@@ -95,9 +95,9 @@ LICENSE                              MIT
 
 ## Related workflow agents
 
-- [test-designer](https://github.com/45ck/workflow-agents) - Own partitions, boundaries, transitions, and oracles
-- [test-designer-beads](https://github.com/45ck/workflow-agents) - Track missing coverage and testability actions
-- [qa-automation-engineer](https://github.com/45ck/workflow-agents) - Turn designed tests into maintainable automation
+- [test-designer](https://github.com/45ck/skill-harness) - Own partitions, boundaries, transitions, and oracles
+- [test-designer-beads](https://github.com/45ck/skill-harness) - Track missing coverage and testability actions
+- [qa-automation-engineer](https://github.com/45ck/skill-harness) - Turn designed tests into maintainable automation
 
 ## Related skill packs
 
