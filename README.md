@@ -93,6 +93,12 @@ uninstall.sh                         global uninstaller
 LICENSE                              MIT
 ```
 
+## Related workflow agents
+
+- [test-designer](https://github.com/45ck/workflow-agents) - Own partitions, boundaries, transitions, and oracles
+- [test-designer-beads](https://github.com/45ck/workflow-agents) - Track missing coverage and testability actions
+- [qa-automation-engineer](https://github.com/45ck/workflow-agents) - Turn designed tests into maintainable automation
+
 ## Related skill packs
 
 - [business-analysis-skills](https://github.com/45ck/business-analysis-skills) - Business analysis techniques, workflows, and quality checks
